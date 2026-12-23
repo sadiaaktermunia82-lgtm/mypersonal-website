@@ -1,0 +1,441 @@
+/* পুরো পেজের ব্যাকগ্রাউন্ড এবং ফন্ট সেটআপ (অন্যান্য পেজের জন্য) */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef5fc; /* হালকা নীলচে ব্যাকগ্রাউন্ড */
+}
+
+/* মূল কন্টেইনার (Home, About, Contact পেজের জন্য) */
+.container {
+    width: 850px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #b8d4f0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* হেডার অংশ (লোগো এবং শিরোনাম) */
+.header {
+    background-color: #0d47a1; /* গাঢ় নীল */
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.container .logo {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 30px;
+    overflow: hidden;
+}
+
+.container .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header h1 {
+    margin: 0 auto;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+/* নেভিগেশন বার (৪টি অপশন ও সার্চ বক্স - অন্যান্য পেজের জন্য) */
+.container .navbar {
+    background-color: #1976d2; /* মাঝারি নীল */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 15px;
+    border-top: 2px solid #ffffff;
+}
+
+.container .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.container .nav-links li {
+    margin-right: 25px;
+}
+
+.container .navbar a,
+.container .nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.container .navbar a:hover,
+.container .nav-links a:hover {
+    color: #fde047;
+    text-decoration: underline;
+}
+
+/* সার্চ বক্স ডিজাইন */
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input[type="text"] {
+    padding: 4px 8px;
+    border: 1px solid #0d47a1;
+    border-radius: 2px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 4px 10px;
+    margin-left: 5px;
+    background-color: #ffffff;
+    color: #0d47a1;
+    border: 1px solid #0d47a1;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.search-box button:hover {
+    background-color: #e3f2fd;
+}
+
+/* মাঝখানের মূল কন্টেন্ট অংশ (প্রফেশনাল ডিজাইন) */
+.main-content {
+    background: linear-gradient(to bottom, #ffffff 0%, #e3f2fd 100%);
+    padding: 35px 45px;
+    min-height: 360px;
+    color: #1e293b;
+}
+
+.main-content h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #0d47a1;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-bottom: 2px solid #90caf9;
+    display: inline-block;
+    padding-bottom: 5px;
+    width: 100%;
+}
+
+.main-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #334155;
+    margin-bottom: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-content .intro-text {
+    font-size: 17px;
+    color: #0f172a;
+}
+
+/* স্কিল ব্যাজ ডিজাইন */
+.skills-box {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px dashed #90caf9;
+}
+
+.skills-box h3 {
+    font-size: 18px;
+    color: #0d47a1;
+    margin-bottom: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    background-color: #1976d2;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ফুটার এবং সোশ্যাল মিডিয়া আইকন */
+.footer {
+    background-color: #0d47a1;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-top: 2px solid #1976d2;
+}
+
+.copyright {
+    font-size: 14px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 8px;
+    background-color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    background-color: #1976d2;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 3px;
+}
+
+.social-icons a:hover {
+    background-color: #0d47a1;
+}
+
+
+/* =========================================
+   GALLERY PAGE SPECIFIC DESIGN (SAM.)
+   ========================================= */
+
+body:has(.gallery-container) {
+    background-color: #f3f5f8;
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* গ্যালারি পেজের নেভিগেশন বার */
+body > header.navbar {
+    background-color: transparent;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 25px 30px;
+}
+
+body > header.navbar .logo {
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: 0.5px;
+}
+
+body > header.navbar .nav-links {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+body > header.navbar .nav-links a {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+body > header.navbar .nav-links a:hover,
+body > header.navbar .nav-links a.active {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.talk-btn {
+    text-decoration: none;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.talk-btn:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* গ্যালারি শিরোনাম ও ৫-কলামের গ্রিড */
+.gallery-container {
+    max-width: 1120px;
+    margin: 15px auto 60px;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.gallery-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 32px;
+}
+
+.Photo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.Photo-card {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    background-color: #e2e8f0;
+}
+
+.Photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.Photo-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ছোট স্ক্রিনের জন্য রেসপন্সিভ */
+@media (max-width: 900px) {
+    .Photo-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .Photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+
+
+/* =========================================
+   CONTACT PAGE DESIGN
+   ========================================= */
+   .contact-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.contact-info {
+    width: 40%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #bbdefb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info h3,
+.contact-form h3 {
+    margin-top: 0;
+    color: #0d47a1;
+    font-size: 19px;
+    border-bottom: 1px solid #90caf9;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.info-item {
+    margin-bottom: 14px;
+    font-size: 15px;
+    color: #334155;
+    line-height: 1.5;
+}
+
+.contact-form {
+    width: 60%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #bbdefb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 9px 12px;
+    margin-bottom: 14px;
+    border: 1px solid #90caf9;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #0d47a1;
+    background-color: #f8fafc;
+}
+
+.send-btn {
+    background-color: #1976d2;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.send-btn:hover {
+    background-color: #0d47a1;
+}
